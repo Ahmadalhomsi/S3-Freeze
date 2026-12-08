@@ -1,0 +1,27 @@
+# Added by Patchboard: Dependabot puts all security fixes for each package
+# manager into one pull request, instead of one pull request per package.
+# Version updates stay off. Delete this file to go back to GitHub's defaults.
+version: 2
+updates:
+  - package-ecosystem: "gomod"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # 0 = no routine version-update PRs; security fixes are still opened.
+    open-pull-requests-limit: 0
+    groups:
+      security-fixes:
+        applies-to: security-updates
+        patterns:
+          - "*"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # 0 = no routine version-update PRs; security fixes are still opened.
+    open-pull-requests-limit: 0
+    groups:
+      security-fixes:
+        applies-to: security-updates
+        patterns:
+          - "*"
